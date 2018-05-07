@@ -27,6 +27,8 @@ After completing the circuits and downloading the library connect each Arduino t
 
 Now press the buttons on the remote and watch it follow your commands! The button that is separated from the other four controls the autonomous mode. Press it and watch the car drive itself while avoiding obstacles. With a slight change in code you can control what it does in this mode as well. You can also simply change the values to make it stop when distances are closer or farther away. You can also change the speed at which the motors spin, which controls the speed of the car. 
 
+There are some issues with the final product, these are noted under the issues tab of this project. The remote control is functional, so do not be discouraged from following through on your own project.
+
 Here is a demo of the completed project: https://youtu.be/RfZ_gW3yCJw
 
 Sources: http://www.electronicsmayhem.com/?p=100 http://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/ https://www.amazon.com/gp/product/B01DKC2EY4/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1 http://www.instructables.com/id/Arduino-433Mhz-Wireless-Communication-Rc-Switch/
