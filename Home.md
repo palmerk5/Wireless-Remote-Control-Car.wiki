@@ -18,4 +18,4 @@ What you will need to complete this project includes:
 
 Now, once you have gathered all of the parts build the circuits as pictured in the resources tab. These are simple and should only take a few minutes to wire up, there are a lot of components and a lot of little things that can be messed up so proceed carefully! 
 
-After complete the circuits connect each Arduino to a computer and upload the code found in the code tab. Be careful to upload the receiver code to the receiver circuit and the transmitter code to the transmitter circuit. 
+After completing the circuits connect each Arduino to a computer and upload the code found in the code tab. Download: Official_Receiver_387_Midterm.ino & Official_Transmittier_387_Midterm.ino ... Be careful to upload the receiver code to the receiver circuit and the transmitter code to the transmitter circuit.
