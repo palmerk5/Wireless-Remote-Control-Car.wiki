@@ -2,6 +2,8 @@ How To: Build a wireless remote control using Arduino
 
 Hello! This is a complete guide how to create a wireless remote control car using Arduino Uno and the Arduino IDE. After following the instructions on this page you will have your very own remote control car that you built from nothing but parts! In addition the code contains special instructions that make the car drive on its own and avoid obstacles.
 
+There are some pictures of the final product in the code section, you can use these as a guide for how to set up your own car and remote. Setting up the car may be challenging as all the components must be secure.
+
 What you will need to complete this project includes:
 
 - Two (2) Arduino Uno
@@ -15,6 +17,7 @@ What you will need to complete this project includes:
 - Wires
 - Two (2) Breadboards
 - Two (2) Printer Cords
+- Lego (for front wheels)
 
 Now, once you have gathered all of the parts build the circuits as pictured in the resources tab. These are simple and should only take a few minutes to wire up, there are a lot of components and a lot of little things that can be messed up so proceed carefully! 
 
